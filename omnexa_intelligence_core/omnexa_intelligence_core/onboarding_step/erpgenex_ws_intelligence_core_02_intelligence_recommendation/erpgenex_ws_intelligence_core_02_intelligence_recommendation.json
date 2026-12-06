@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create",
+ "creation": "2026-12-05 23:16:19.569906",
+ "description": "Create or review your first **Intelligence Recommendation** record from this workspace.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-06 15:30:19.641043",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-intelligence_core-02-intelligence_recommendation",
+ "owner": "Administrator",
+ "reference_document": "Intelligence Recommendation",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Get started with Intelligence Recommendation",
+ "validate_action": 1
+}

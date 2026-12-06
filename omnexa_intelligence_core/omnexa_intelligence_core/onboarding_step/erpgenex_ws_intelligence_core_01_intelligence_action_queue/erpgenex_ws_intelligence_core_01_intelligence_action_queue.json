@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create",
+ "creation": "2026-12-05 23:16:19.563154",
+ "description": "Create or review your first **Intelligence Action Queue** record from this workspace.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-06 15:30:19.634710",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-intelligence_core-01-intelligence_action_queue",
+ "owner": "Administrator",
+ "reference_document": "Intelligence Action Queue",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Get started with Intelligence Action Queue",
+ "validate_action": 1
+}

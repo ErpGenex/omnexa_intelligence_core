@@ -1,0 +1,41 @@
+{
+ "allow_roles": [
+  {
+   "role": "Desk User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "creation": "2026-12-05 23:16:19.606496",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://frappe.io/framework",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-06 15:30:19.710420",
+ "modified_by": "Administrator",
+ "module": "Omnexa Intelligence Core",
+ "name": "ERPGENEX \u2014 Intelligence Core",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "ERPGENEX-WS-intelligence_core-01-intelligence_action_queue"
+  },
+  {
+   "step": "ERPGENEX-WS-intelligence_core-02-intelligence_recommendation"
+  },
+  {
+   "step": "ERPGENEX-WS-intelligence_core-03-intelligence_signal"
+  },
+  {
+   "step": "ERPGENEX-WS-intelligence_core-04-prediction_snapshot"
+  },
+  {
+   "step": "ERPGENEX-WS-intelligence_core-home"
+  }
+ ],
+ "subtitle": "Guided setup for this workspace.",
+ "success_message": "You are ready to work in Intelligence Core.",
+ "title": "Intelligence Core"
+}
