@@ -82,7 +82,8 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "Pending Approval\nApproved\nQueued\nRunning\nSimulated\nExecuted\nFailed\nRejected\nCancelled",
-   "default": "Pending Approval"
+   "default": "Pending Approval",
+   "in_list_view": 1
   },
   {
    "fieldname": "approved_by",

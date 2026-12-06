@@ -50,7 +50,8 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "New\nViewed\nAccepted\nRejected\nDeferred",
-   "default": "New"
+   "default": "New",
+   "in_list_view": 1
   },
   {
    "fieldname": "analysis_section",
