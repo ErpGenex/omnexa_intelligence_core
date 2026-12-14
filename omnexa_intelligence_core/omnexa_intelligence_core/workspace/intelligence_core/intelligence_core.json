@@ -1,0 +1,121 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Intelligence Core\", \"col\": 12}}, {\"id\": \"intelligence-core-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Intelligence Core</b></span>\", \"col\": 12}}, {\"id\": \"intelligence-core-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"intelligence-core-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Action Queue\", \"col\": 4}}, {\"id\": \"intelligence-core-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Recommendation\", \"col\": 4}}, {\"id\": \"intelligence-core-op2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Signal\", \"col\": 4}}, {\"id\": \"intelligence-core-op3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Prediction Snapshot\", \"col\": 4}}, {\"id\": \"intelligence-core-op4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Executive Dashboard\", \"col\": 4}}, {\"id\": \"intelligence-core-op5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Ops Dashboard\", \"col\": 4}}, {\"id\": \"intelligence-core-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"intelligence-core-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Action Queue Register\", \"col\": 4}}, {\"id\": \"intelligence-core-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Recommendation Register\", \"col\": 4}}, {\"id\": \"intelligence-core-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Intelligence Signal Register\", \"col\": 4}}, {\"id\": \"intelligence-core-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"intelligence-core-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Intelligence Action Queue\", \"col\": 4}}, {\"id\": \"intelligence-core-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Intelligence Recommendation\", \"col\": 4}}, {\"id\": \"intelligence-core-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Intelligence Signal\", \"col\": 4}}, {\"id\": \"intelligence-core-nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Prediction Snapshot\", \"col\": 4}}, {\"id\": \"intelligence-core-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}]",
+ "creation": "2026-12-05 22:42:21.439322",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "es-line-zap",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Intelligence Core",
+ "links": [],
+ "modified": "2026-12-14 08:12:40.257678",
+ "modified_by": "Administrator",
+ "module": "Omnexa Intelligence Core",
+ "name": "Intelligence Core",
+ "number_cards": [
+  {
+   "label": "Intelligence Action Queue",
+   "number_card_name": "Intelligence Action Queue"
+  },
+  {
+   "label": "Intelligence Recommendation",
+   "number_card_name": "Intelligence Recommendation"
+  },
+  {
+   "label": "Intelligence Signal",
+   "number_card_name": "Intelligence Signal"
+  },
+  {
+   "label": "Prediction Snapshot",
+   "number_card_name": "Prediction Snapshot"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "Settings",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 51.0,
+ "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Intelligence Action Queue",
+   "link_to": "Intelligence Action Queue",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Intelligence Recommendation",
+   "link_to": "Intelligence Recommendation",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Intelligence Signal",
+   "link_to": "Intelligence Signal",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Prediction Snapshot",
+   "link_to": "Prediction Snapshot",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "icon": "es-line-filetype",
+   "label": "Executive Dashboard",
+   "link_to": "ic-executive-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "icon": "dashboard",
+   "label": "Intelligence Ops Dashboard",
+   "link_to": "intelligence-ops-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Intelligence Action Queue Register",
+   "link_to": "Intelligence Action Queue Register",
+   "report_ref_doctype": "Intelligence Action Queue",
+   "type": "Report"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Intelligence Recommendation Register",
+   "link_to": "Intelligence Recommendation Register",
+   "report_ref_doctype": "Intelligence Recommendation",
+   "type": "Report"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Intelligence Signal Register",
+   "link_to": "Intelligence Signal Register",
+   "report_ref_doctype": "Intelligence Signal",
+   "type": "Report"
+  }
+ ],
+ "title": "Intelligence Core"
+}
